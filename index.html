@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./shared/fonts.css">
+    <link rel="stylesheet" href="./shared/styles.css">
+    <link rel="stylesheet" href="profile.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="searchBar.css">
+    <link rel="stylesheet" href="index.css">
+
+    <title>Document</title>
+</head>
+<body>
+    <div class="main-container">
+    <div class="main-wrapper">
+        <header class="header">
+            <div><span class="header__logo logo-font">devfinder</span></div>
+            <button class="header__theme-toggle header__theme-toggle-text-preset">DARK
+                <img src="./icons/moonP.png" alt="moon" class="header__theme-toggle-icon">
+            </button>
+        </header>
+        <section class="search-bar ">
+            <label for="search-bar-input">
+                <img src="./icons/SearchIcon.svg" alt="search icon" class="search-bar__icon search-bar__icon_margin-right_20">
+            </label>
+            <input type="text" id="search-bar-input" placeholder="Search GitHub username..." class="search-bar__input search-bar__input-font-type">
+            <span></span>
+            <button type="submit" class="search-bar__button text-preset-5">Search</button>
+        </section>
+        <section class="profile">
+            <img src="icons/profilePicture.png" alt="profile pictures" class="profile-info__profile-picture">
+            <header class="profile-info__header">
+                <div>
+                    <div class="text-preset-1">The Octocat</div>
+                    <div class="text-preset-3">@octocat</div>
+                </div>
+                <span class="text-preset-6">Joined 25 Jan 2011</span>
+            </header>
+            <section class="profile-info__bio text-preset-6">
+                    This profile has no bio
+            </section>
+            <section class="profile-info__stats">
+                <div class="profile-info__stats-card">
+                    <div class="profile-info__stats-card-name text-preset-7">
+                        Repos 
+                    </div>
+                    <div class="profile-info__stats-card-value text-preset-2">
+                        8
+                    </div>
+                </div>    
+                <div class="profile-info__stats-card">
+                    <div class="profile-info__stats-card-name text-preset-7">
+                        Followers 
+                    </div>
+                    <div class="profile-info__stats-card-value text-preset-2">
+                        3938
+                    </div>
+                </div>
+                <div class="profile-info__stats-card">
+                    <div class="profile-info__stats-card-name text-preset-7">
+                        Following
+                    </div>
+                    <div class="profile-info__stats-card-value text-preset-2">
+                        9
+                    </div>
+                </div>           
+            </section>
+            <section class="profile-info__socials">
+                <div class="profile-info__socials-card text-preset-6">
+                    <img src="icons/locationIcon.svg" alt="github" class="profile-info__icon"/>
+                    <a class="profile-info_text-decorator" tabindex="1">San Francisco</a>
+                </div>
+                <div class="profile-info__socials-card text-preset-6" >
+                    <img src="icons/path.svg" alt="github" class="profile-info__icon"/>
+                    <a class="profile-info_text-decorator" tabindex="1">Not Available</a>
+                </div>
+                <div class="profile-info__socials-card text-preset-6">
+                    <img src="icons/blogIcon.svg" alt="github" class="profile-info__icon"/>
+                    <a class="profile-info_text-decorator" tabindex="1">https://github.com</a>
+                </div>
+                <div class="profile-info__socials-card text-preset-6">
+                    <img src="icons/companyIcon.svg" alt="github" class="profile-info__icon"/>
+                    <a class="profile-info_text-decorator" tabindex="1">@github</a>
+                 </div>
+            </section>
+
+        </section>
+    </div>
+    </div>
+</body>
+</html>

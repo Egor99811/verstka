@@ -1,0 +1,71 @@
+  .text-preset-3,
+  .text-preset-3-mobile,
+  .text-preset-4,
+  .text-preset-6,
+  .text-preset-7 {
+    font-family: "Space Mono", monospace;
+    font-weight: 400;
+    font-style: normal;
+  }
+
+  .text-preset-1,
+  .text-preset-2,
+  .text-preset-5,
+  .text-preset-8 {
+    font-family: "Space Mono", monospace;
+    font-weight: 700;
+    font-style: normal;
+  }
+
+  .logo-font {
+    font-family: "Space Mono", monospace;
+    font-weight: 700;
+    font-size: 26px;
+    font-style: normal;
+  }
+
+  .text-preset-1 {
+    font-size: 24px;
+    line-height: 120%;
+  }
+
+  .text-preset-2 {
+    font-size: 22px;
+    line-height: 140%;
+  }
+
+  .text-preset-3 {
+    font-size: 18px;
+    line-height: 140%;
+  }
+
+  .text-preset-3-mobile {
+    font-size: 13px;
+    line-height: 140%;
+  }
+
+  .text-preset-4 {
+    font-size: 16px;
+    line-height: 150%;
+  }
+
+  .text-preset-5 {
+    font-size: 16px;
+    line-height: 150%;
+  }
+
+  .text-preset-6 {
+    font-size: 15px;
+    line-height: 150%;
+  }
+
+  .text-preset-7 {
+    font-size: 13px;
+    line-height: 150%;
+  }
+
+  .text-preset-8 {
+    font-size: 13px;
+    line-height: 140%;
+    letter-spacing: 2.5px;
+  }

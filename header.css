@@ -1,0 +1,54 @@
+@import './shared/styles.css';
+
+.header {
+    max-width: var(--main-width);
+    max-height: 26px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__logo {
+    height: 26px;
+    text-shadow: var(--main-text-shadow);
+}
+
+.header__theme-toggle {
+    max-height: 20px;
+    max-width: 82px;
+    padding: 0px;
+    border: none;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: var(--color-neutral-500);
+    border-radius: var(--radius-4);
+    background-color: var(--main-color);
+}
+
+.header__theme-toggle:hover {
+    cursor: pointer;
+}
+
+.header__theme-toggle:focus {
+    outline-color: var(--color-blue-500);
+    outline-offset: 5px;
+}
+
+.header__theme-toggle-text-preset {
+    font-family: "Space Mono", monospace;
+    color: var(--color-neutral-500);
+    font-size: 13px;
+    letter-spacing: 2.5px;
+}
+
+.header__theme-toggle-text-preset:hover {
+    color: var(--color-neutral-700);
+}
+
+.header__theme-toggle-icon {
+  margin-left: 20px;
+}
