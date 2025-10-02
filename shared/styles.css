@@ -1,0 +1,74 @@
+ body {
+    margin: 0;
+    padding: 0;
+    width: 100vw;
+    height: 100vh;
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    border: 0;
+}
+
+:root {
+    --color-neutral-900: #141D2F;
+    --color-neutral-800: #1E2A47;
+    --color-neutral-700: #2B3442;
+    --color-neutral-500: #4B6A9B;
+    --color-neutral-300: #697C9A;
+    --color-neutral-200: #90A4D4;
+    --color-neutral-100: #F6F8FF;
+    --color-neutral-0: #FFFFFF;
+
+    --color-blue-300: #60ABFF;
+    --color-blue-500: #0079FF;
+
+    --color-red-500: #F74646;
+
+    --main-box-shadow-color: #00000040; 
+    --box-shadow-color: #4660BB33;
+
+    --main-box-shadow: 0px 4px 4px 0px var(--main-box-shadow-color);
+    --main-text-shadow: 0px 4px 4px var(--main-box-shadow-color);
+    --item-box-shadow: 0px 16px 30px -10px var(--box-shadow-color);
+
+    --radius-0: 0;
+    --radius-4: 4px;
+    --radius-8: 8px;
+    --radius-12: 12px;
+    --radius-16: 16px;
+    --radius-20: 20px;
+    --radius-24: 24px;
+    --radius-full: 999px;
+
+    --spacing-0: 0;
+    --spacing-025: 2px;
+    --spacing-050: 4px;
+    --spacing-075: 6px;
+    --spacing-100: 8px;
+    --spacing-125: 10px;
+    --spacing-150: 12px;
+    --spacing-200: 16px;
+    --spacing-250: 20px;
+    --spacing-300: 24px;
+    --spacing-400: 32px;
+    --spacing-500: 40px;
+    --spacing-600: 48px;
+    --spacing-800: 64px;
+    --spacing-1000: 80px;
+
+    --desktop-width: 730px;
+    --desktop-height: 570px;
+
+    --tablet--width: 704px;
+    --tablet--height: 570px;
+
+    --mobile--width: 375px;
+    --mobile--height: 771px;
+
+    --info-profile-width: 480px;
+
+    --main-background-color: var(--color-neutral-100);
+    --card-background-color: var(--color-neutral-0); 
+}

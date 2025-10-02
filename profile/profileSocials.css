@@ -1,0 +1,39 @@
+
+.profile__socials {
+    height: 62px;
+    max-width: var(--info-profile-width);
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-content: space-between;
+}
+
+@media(max-width:375px) {
+    .profile__socials {
+        height: auto;
+
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+
+.profile__socials-card {
+    width: 232px;
+    height: 23px;
+
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    font-family: "Space Mono", monospace;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 150%;
+    color: var(--color-neutral-500);
+}
+
+.profile_text-decorator:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}

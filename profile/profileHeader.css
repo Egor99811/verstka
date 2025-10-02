@@ -1,0 +1,38 @@
+
+.profile__header {
+    max-width: var(--info-profile-width);
+    max-height: 57px;
+    display: flex;
+    justify-content: space-between;
+}
+
+@media(max-width: 375px) {
+    .profile__header {
+        max-height: 84px;
+        flex-direction: column;
+        gap: 4px;
+    }
+    
+}
+
+.profile__username {
+    font-family: "Space Mono", monospace;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 120%;
+}
+
+.profile__user-link {
+    font-family: "Space Mono", monospace;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 140%;
+}
+
+.profile__join-date {
+    font-family: "Space Mono", monospace;
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 150%;
+    color: var(--color-neutral-500);
+}

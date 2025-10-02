@@ -1,0 +1,41 @@
+.profile__stats {
+    height: 85px;
+    max-width: var(--info-profile-width);
+    padding: 15px 32px;
+
+    display: flex;
+
+    background-color: var(--main-background-color);
+    border-radius: var(--radius-8);
+}
+
+@media(max-width:375px) {
+    .profile__stats {
+        height: auto;
+        width: 100%;
+        padding: 16px 20px;
+
+        flex-direction: column;
+        gap: 16px;
+    }
+}
+
+.profile__stats-card-name {
+    font-family: "Space Mono", monospace;
+    font-weight: 400;
+    height: 20px;
+    font-size: 13px;
+    line-height: 150%;
+}
+
+.profile__stats-card-value {
+    font-family: "Space Mono", monospace;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 140%;
+    height: 31px;
+}
+
+.profile__stats-card{
+    width: 100%;
+}

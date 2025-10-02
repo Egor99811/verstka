@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="fonts.css">
+    <link rel="stylesheet" href="error.css">
+    <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="searchBar.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="profile.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="main-container">
+        <div class="main-wrapper main-wrapper_not-found">
+            <header class="header">
+                <div><span class="header__logo logo-font">devfinder</span></div>
+                <button class="header__theme-toggle text-preset-8">DARK
+                    <img src="./icons/moon.svg" alt="moon" class="header__theme-toggle-icon">
+                </button>
+            </header>
+            <section class="search-bar">
+                <label for="searchBarInput">
+                    <img src="./icons/SearchIcon.svg" alt="search icon" class="search-bar__icon">
+                </label>
+                <input type="text" id="searchBarInput" placeholder="Search GitHub username..." class="search-bar__input">
+                <span></span>
+                <button type="submit" class="search-bar__button">Search</button>
+            </section>
+            <section class="profile profile_not-found">
+                <span class="profile__not-found-title">No results found</span>
+                <span class="profile__not-found-text">We couldn’t find any GitHub users matching your search. Please double-check the username and try again.</span>
+            </section>
+        </div>
+        </div>
+</body>
+</html>
